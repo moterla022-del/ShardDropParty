@@ -1,0 +1,47 @@
+# ShardDropParty Messages (Kyori MiniMessage - auto-downsampled on 1.8.8 - 1.15.2)
+# Signature Electric Aqua theme (#06B6D4) with Sky Blue Shard highlights & Gold jackpots.
+
+prefix: "<#06B6D4><bold>DROP PARTY</bold> <#475569>» "
+
+general:
+  no-permission: "<prefix><#F43F5E>You do not have permission to do that."
+  player-only: "<prefix><#F43F5E>This command can only be used in-game."
+  player-not-found: "<prefix><#F43F5E>Player <#F8FAFC><player> <#F43F5E>was not found."
+  invalid-number: "<prefix><#F43F5E>Please enter a valid positive number."
+  reloaded: "<prefix><#22C55E>ShardDropParty configuration, messages, and zones reloaded."
+
+event:
+  started-broadcast: "<prefix><#06B6D4>A Glowing Shard Rain has started at <#F8FAFC><zone> <#94A3B8>for <#FBBF24><duration>s<#94A3B8>! Triggered by <#38BDF8><trigger><#94A3B8>."
+  start-title: "<#06B6D4>SHARD DROP PARTY"
+  start-subtitle: "<#94A3B8>Collect glowing crystals at <#F8FAFC><zone>"
+  bossbar-format: "<#06B6D4>SHARD RAIN <#64748B>» <#FBBF24><time> <#64748B>· <#38BDF8><collected> Shards Rained"
+  pickup-normal: "<#06B6D4>✦ Collected Shard Crystal <#64748B>» <#38BDF8>+<shards> Shards"
+  pickup-rare: "<#FBBF24>✦ Rare Crystal! <#64748B>» <#38BDF8>+<shards> Shards"
+  pickup-jackpot-actionbar: "<#F59E0B>★ JACKPOT CRYSTAL! <#64748B>» <#38BDF8>+<shards> Shards"
+  pickup-jackpot-broadcast: "<prefix><#FBBF24><player> <#94A3B8>caught a <#F59E0B>Jackpot Crystal <#94A3B8>for <#38BDF8>+<shards> Shards<#94A3B8>!"
+  ended-header: "<prefix><#06B6D4>Shard Rain ended! <#F8FAFC><crystals> <#94A3B8>crystals collected for <#38BDF8><shards> Shards<#94A3B8>."
+  ended-podium-entry: " <#FBBF24>#<rank> <#F8FAFC><player> <#64748B>» <#38BDF8><shards> Shards <#64748B>(<crystals> crystals)"
+  already-active: "<prefix><#F43F5E>A Shard Drop Party is already active! Wait for it to finish or run <#06B6D4>/sdropadmin stop<#F43F5E>."
+  not-active: "<prefix><#94A3B8>No Shard Drop Party is currently active."
+  no-zones: "<prefix><#F43F5E>No drop zone is set yet! Use <#06B6D4>/sdropadmin wand <#F43F5E>and <#06B6D4>/sdropadmin setzone <name><#F43F5E>."
+  zone-not-found: "<prefix><#F43F5E>Drop zone <#F8FAFC><zone> <#F43F5E>was not found."
+  stopped: "<prefix><#F59E0B>Stopped the active Shard Drop Party."
+
+wand:
+  given: "<prefix><#22C55E>Given Drop Zone Wand. <#94A3B8>Left-click Pos 1, Right-click Pos 2, then run <#06B6D4>/sdropadmin setzone <name><#94A3B8>."
+  pos1-set: "<prefix><#06B6D4>Pos 1 <#94A3B8>set to <#F8FAFC><x>, <y>, <z> <#64748B>(<world>)"
+  pos2-set: "<prefix><#06B6D4>Pos 2 <#94A3B8>set to <#F8FAFC><x>, <y>, <z> <#64748B>(<world>)"
+  selection-incomplete: "<prefix><#F43F5E>Select both Pos 1 and Pos 2 with <#06B6D4>/sdropadmin wand <#F43F5E>first."
+  different-worlds: "<prefix><#F43F5E>Pos 1 and Pos 2 must be in the same world."
+  zone-saved: "<prefix><#22C55E>Saved Drop Zone <#06B6D4><zone> <#64748B>(<world>, <volume> blocks)<#94A3B8>."
+  zone-removed: "<prefix><#F43F5E>Removed Drop Zone <#F8FAFC><zone><#94A3B8>."
+
+voucher:
+  given: "<prefix><#22C55E>Gave <#F8FAFC><amount>x <#06B6D4>Shard Rain Voucher <#64748B>(<duration>s) <#94A3B8>to <#F8FAFC><player><#94A3B8>."
+  redeemed: "<prefix><#22C55E>Activated your <#06B6D4>Shard Rain Voucher <#64748B>(<duration>s)<#94A3B8>!"
+  invalid: "<prefix><#F43F5E>That Shard Rain Voucher is invalid or tampered."
+
+editor:
+  prompt: "<prefix><#06B6D4><title><#64748B>: <#94A3B8><prompt> <#64748B>(Type <#F43F5E>cancel <#64748B>to abort)"
+  cancelled: "<prefix><#94A3B8>Edit cancelled."
+  saved: "<prefix><#22C55E>Saved changes to <#F8FAFC>config.yml<#94A3B8>."
