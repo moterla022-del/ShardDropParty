@@ -1,0 +1,65 @@
+# ShardDropParty Configuration (Official ShardMarket Addon)
+# Edit every setting visually in-game with: /sdropadmin editor
+# Full documentation & AI assistant guide: plugins/ShardDropParty/AI_GUIDE.md
+
+event:
+  # Default Shard Rain duration in seconds
+  duration-seconds: 60
+  # Default zone name when running /sdropadmin start without specifying a zone
+  default-zone: "spawn"
+  # Spawn wave interval in ticks (20 ticks = 1 second)
+  spawn-interval-ticks: 15
+  # Number of glowing Shard crystals spawned per wave
+  crystals-per-wave: 3
+  # Maximum crystals active in the zone simultaneously
+  max-active-crystals: 24
+  # Seconds before an uncollected crystal fades out to keep the arena fresh
+  crystal-lifetime-seconds: 18
+  # Horizontal pickup radius in blocks (walking over crystals collects them cleanly)
+  pickup-radius-blocks: 1.65
+
+rewards:
+  # Base random Shards awarded per normal Shard crystal
+  min-shards: 5
+  max-shards: 20
+  # Rare Golden Crystal (2.5x Shards) chance (0.0 to 1.0)
+  rare-chance: 0.15
+  rare-multiplier: 2.5
+  # Jackpot Nether Star Crystal (5.0x Shards + mini broadcast) chance (0.0 to 1.0)
+  jackpot-chance: 0.04
+  jackpot-multiplier: 5.0
+  # Scale crystal rewards with the player's ShardMarket rank/booster multiplier
+  use-shardmarket-multiplier: false
+
+crystals:
+  normal-material: "AMETHYST_SHARD"
+  rare-material: "GOLD_INGOT"
+  jackpot-material: "NETHER_STAR"
+  # Scale for 1.19.4+ ItemDisplay crystals (when using PacketEvents)
+  display-scale: 0.72
+
+hud:
+  # Show a live BossBar countdown during events (1.9+; automatically uses ActionBar on 1.8.8)
+  bossbar-enabled: true
+  # Color: BLUE, PURPLE, PINK, RED, GREEN, YELLOW, WHITE
+  bossbar-color: "BLUE"
+  # Show ActionBar notification each time a player collects a crystal
+  pickup-actionbar: true
+  # Show screen Title alert when a Shard Drop Party starts
+  start-title-enabled: true
+
+auto-trigger:
+  # Automatically launch a Shard Rain when a ShardMarket Global Booster activates!
+  on-global-booster: true
+  # Minimum minutes between automatic booster-triggered Drop Parties
+  cooldown-minutes: 15
+
+gui:
+  border-pane: "GRAY_STAINED_GLASS_PANE"
+  filler-pane: "BLACK_STAINED_GLASS_PANE"
+
+# Asynchronous GitHub Releases update checker (zero-rate-limit redirect)
+update-checker:
+  enabled: true
+  notify-admins-on-join: true
+  github-repo: "moterla022-del/ShardDropParty"
